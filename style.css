@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    min-height: 100vh;
+
+    display: grid;
+
+    place-items: center;
+
+    padding: 20px;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    color: #f5f5f5;
+
+    background: #101014;
+}
+
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator {
+    width: min(390px, 100%);
+
+    padding: 24px;
+
+    border: 1px solid #303039;
+
+    border-radius: 24px;
+
+    background: #19191f;
+
+    box-shadow:
+        0 25px 70px
+        rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.calculator-header {
+    margin-bottom: 18px;
+}
+
+.calculator-header span {
+    color: #a78bfa;
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.15em;
+}
+
+.calculator-header h1 {
+    margin: 5px 0 0;
+
+    font-size: 1.5rem;
+}
+
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display {
+    width: 100%;
+
+    height: 85px;
+
+    margin-bottom: 16px;
+
+    padding: 15px;
+
+    border: 1px solid #34343d;
+
+    border-radius: 15px;
+
+    outline: none;
+
+    background: #0e0e12;
+
+    color: white;
+
+    text-align: right;
+
+    font-size: 2.25rem;
+}
+
+
+/* =========================
+   BUTTON GRID
+========================= */
+
+.buttons {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons button {
+
+    min-height: 64px;
+
+    border: 1px solid #34343d;
+
+    border-radius: 14px;
+
+    background: #24242b;
+
+    color: #f5f5f5;
+
+    font-size: 1.15rem;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.12s ease,
+        background 0.2s ease;
+}
+
+
+.buttons button:hover {
+
+    background: #30303a;
+
+}
+
+
+.buttons button:active {
+
+    transform: scale(0.95);
+
+}
+
+
+/* =========================
+   OPERATOR BUTTONS
+========================= */
+
+.buttons .operator {
+
+    background: #32265a;
+
+    color: #d9caff;
+
+}
+
+
+/* =========================
+   UTILITY BUTTONS
+========================= */
+
+.buttons .utility {
+
+    background: #292930;
+
+    color: #c8c8d2;
+
+}
+
+
+/* =========================
+   EQUALS
+========================= */
+
+.buttons .equals {
+
+    background: #8b5cf6;
+
+    color: white;
+
+}
+
+
+/* =========================
+   ZERO BUTTON
+========================= */
+
+.buttons .zero {
+
+    grid-column: span 2;
+
+}
+
+
+/* =========================
+   KEYBOARD HINT
+========================= */
+
+.keyboard-hint {
+
+    margin: 16px 0 0;
+
+    color: #858590;
+
+    text-align: center;
+
+    font-size: 0.78rem;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+    .calculator {
+
+        padding: 18px;
+
+    }
+
+
+    .buttons button {
+
+        min-height: 58px;
+
+    }
+
+}
